@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hangman</title>
+<link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>Hangman</h1>
+<p><label for="cat">Category </label><select id="cat"><option value="">Surprise me</option></select></p>
+<p id="hint"></p>
+<svg viewBox="0 0 120 140" role="img" aria-label="Gallows">
+<path d="M10 135H90M30 135V8H80V25"/>
+<circle class="part" cx="80" cy="38" r="13"/>
+<path class="part" d="M80 51V92"/><path class="part" d="M80 62L62 77"/><path class="part" d="M80 62L98 77"/><path class="part" d="M80 92L65 117"/><path class="part" d="M80 92L95 117"/>
+</svg>
+<div id="word" aria-live="polite"></div>
+<p id="msg" role="status"></p>
+<div id="keys"></div>
+<button id="new">New word</button>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
